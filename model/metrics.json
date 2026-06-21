@@ -1,0 +1,11 @@
+{
+  "random_forest_accuracy": 0.9857142857142858,
+  "nn_accuracy": 1.0,
+  "classes": [
+    "Gryffindor",
+    "Hufflepuff",
+    "Ravenclaw",
+    "Slytherin"
+  ],
+  "dataset_rows": 1400
+}
